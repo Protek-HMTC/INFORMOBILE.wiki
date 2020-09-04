@@ -4,3 +4,5 @@
 - [Git dan Github](https://github.com/Protek-HMTC/INFORMOBILE/blob/master/Modul/Modul%203/Git%20dan%20Github.md)
 - [Object-Oriented Programming](https://github.com/Protek-HMTC/INFORMOBILE/blob/master/Modul/Modul%204/Object-Oriented%20Programming%20(Pemrograman%20Berorientasi%20Objek).md)
 - [Activity](https://github.com/Protek-HMTC/INFORMOBILE/blob/master/Modul/Modul%205/Activity.md)
+- [Intent](https://github.com/Protek-HMTC/INFORMOBILE/blob/master/Modul/Modul%206/Intent.md)
+- [Fragment](https://github.com/Protek-HMTC/INFORMOBILE/tree/master/Modul/Modul%207)
