@@ -4,6 +4,8 @@
 - [Activity](https://github.com/Protek-HMTC/INFORMOBILE/blob/master/Modul/Modul%203/Activity.md)
 - [Intent](https://github.com/Protek-HMTC/INFORMOBILE/blob/master/Modul/Modul%204/Intent.md)
 - [Fragment](https://github.com/Protek-HMTC/INFORMOBILE/blob/master/Modul/Modul%205/Fragment.md)
+- [Libraries](https://github.com/Protek-HMTC/INFORMOBILE/blob/master/Modul/Modul%206/Libraries.md)
+- [RecyclerView & CardView](https://github.com/Protek-HMTC/INFORMOBILE/blob/master/Modul/Modul%207/RecyclerView%20%26%20CardView.md)
 
 # Daftar Isi (Extra)
 - [Git dan Github](https://github.com/Protek-HMTC/INFORMOBILE/blob/master/Modul/Modul%20Extra/Git%20dan%20Github/Git%20dan%20Github.md)
