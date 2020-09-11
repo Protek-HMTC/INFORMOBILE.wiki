@@ -6,6 +6,10 @@
 - [Fragment](https://github.com/Protek-HMTC/INFORMOBILE/blob/master/Modul/Modul%205/Fragment.md)
 - [Libraries](https://github.com/Protek-HMTC/INFORMOBILE/blob/master/Modul/Modul%206/Libraries.md)
 - [RecyclerView & CardView](https://github.com/Protek-HMTC/INFORMOBILE/blob/master/Modul/Modul%207/RecyclerView%20%26%20CardView.md)
+- [Connecting Apps to Internet](https://github.com/Protek-HMTC/INFORMOBILE/blob/master/Modul/Modul%208/Connecting%20Apps%20to%20Internet.md)
+- [MVVM Architecture](https://github.com/Protek-HMTC/INFORMOBILE/blob/master/Modul/Modul%209/MVVM%20Architecture.md)
+- [Services](https://github.com/Protek-HMTC/INFORMOBILE/blob/master/Modul/Modul%2010/Services.md)
+- [SQLite & SharedPreferences](https://github.com/Protek-HMTC/INFORMOBILE/blob/master/Modul/Modul%2011/SQLite%20%26%20SharedPreferences.md)
 
 # Daftar Isi (Extra)
 - [Git dan Github](https://github.com/Protek-HMTC/INFORMOBILE/blob/master/Modul/Modul%20Extra/Git%20dan%20Github/Git%20dan%20Github.md)
